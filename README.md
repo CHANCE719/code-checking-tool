@@ -1,4 +1,4 @@
-# Kyrj Metrics
+# Kyrj code-checking-tool
 
 基于 Python AST 的代码度量工具，统计圈复杂度、函数行数、类耦合度，输出终端、JSON 与单文件 HTML 可视化报告。运行时零第三方依赖，仅使用标准库。
 
